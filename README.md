@@ -1,4 +1,4 @@
-<h1 align="center">Frostlight</h1>
+<h1 align="center">Merry Christmas</h1>
 
 <p align="center"><strong>A 3D Christmas tree that changes color with the music</strong></p>
 <p align="center">Python · Pygame CE · NumPy · K-means clustering</p>
